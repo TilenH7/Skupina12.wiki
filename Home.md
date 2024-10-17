@@ -2,4 +2,4 @@
 
 Za temo smo si izbrali orožje, ki je bilo uporabljeno med prvo in drugo svetovno vojno. Slovenija, čeprav majhna država, je bila del različnih državnih tvorb, vključno z Avstro-Ogrsko v prvi svetovni vojni in Jugoslavijo v drugi svetovni vojni. V teh obdobjih je slovenski narod izkusil številne izzive, vključno z obrambo svoje domovine in ohranjanjem kulturne identitete.
 
-Izbral sem slovensko orožje, ker simbolizira upor in boj za svobodo ter neodvisnost.
+Izbrali smo si slovensko orožje, ker simbolizira upor in boj za svobodo ter neodvisnost.

@@ -1,2 +1,1 @@
-Maks ferkul je pedr
--Maks
+#1 Slovensko orožje v času vojn

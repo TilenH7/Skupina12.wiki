@@ -1,2 +1,1 @@
-# Maks ma
-# rad otroke
+# Maks ma rad otroke

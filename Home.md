@@ -1,7 +1,6 @@
-# Slovensko orožje v času vojn
+# Slovensko orožje v času bojevanja
 
-
-Slovensko orožje v času prve in druge svetovne vojne sem izbral zaradi njegove simbolične in praktične vrednosti. Slovenija, čeprav majhna država, je bila del različnih državnih tvorb, vključno z Avstro-Ogrsko v prvi svetovni vojni in Jugoslavijo v drugi svetovni vojni. V teh obdobjih je slovenski narod izkusil številne izzive, vključno z obrambo svoje domovine in ohranjanjem kulturne identitete.
+Za temo smo si izbrali orožje, ki je bilo uporabljeno med prvo in drugo svetovno vojno. Slovenija, čeprav majhna država, je bila del različnih državnih tvorb, vključno z Avstro-Ogrsko v prvi svetovni vojni in Jugoslavijo v drugi svetovni vojni. V teh obdobjih je slovenski narod izkusil številne izzive, vključno z obrambo svoje domovine in ohranjanjem kulturne identitete.
 
 Med prvo svetovno vojno so slovenski vojaki večinoma uporabljali orožje, ki ga je zagotavljala Avstro-Ogrska vojska. Med najpogostejšimi orožji je bila puška Mannlicher M1895, ki je bila standardna pehotna puška avstro-ogrske vojske. Ta puška je bila cenjena zaradi svoje natančnosti in enostavnosti vzdrževanja, kar je bilo ključnega pomena v težkih pogojih na fronti, kot je soška fronta, kjer so se bojevali številni slovenski vojaki.
 
